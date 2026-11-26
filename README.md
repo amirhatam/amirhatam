@@ -10,7 +10,21 @@
 
 </br>
 
-<h5>Driven by an unwavering passion for coding, my fervent pursuit of programming languages and problem-solving illuminates my career path. Additionally, I find solace and inspiration in the rhythmic stride of running and the serene embrace of nature, as I embark on invigorating walks that nurture both my physical and creative well-being.</h5>
+<h5>I am a Fullstack developer specialized in DevOps, which allows me to have a global view of the entire application lifecycle, from design to production.
+
+
+
+My latest mission perfectly illustrates this dual expertise. I managed the entire value chain:  
+
+- Analysis & Design: Requirements gathering and technical specifications drafting. 
+
+- Development & Optimization: Code refactoring to improve maintainability.  
+
+- DevOps Culture: Deployment automation (CI/CD) and monitoring implementation to ensure system stability.    
+
+
+
+I am always eager to embrace new challenges and continue learning.    </h5>
 
 <p align="center">
 <img src="./aws-certified-solutions-architect-associate.png" height="300" />
